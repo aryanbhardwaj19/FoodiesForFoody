@@ -2,20 +2,26 @@
 
 FoodiesForFoody is a full-stack web application designed to manage food items and user interactions for a food delivery or restaurant management system. It provides an admin interface for managing food items and users, along with a backend API for handling data operations.
 
-# Admin panel
-![Screenshot (485)](https://github.com/user-attachments/assets/7fdbdf65-49df-49ed-b179-c3b88815eddb)
+# Admin panel 1
+![Admin_Panel](screenshots/Admin_Panel.png)
+
+# Admin panel 2
+![Admin_Panel_2](screenshots/Admin_Panel_2.png)
 
 # User End Application
-![Screenshot (486)](https://github.com/user-attachments/assets/44c1d733-d497-4b3f-8433-275706b9c664)
+![User_end_Application](screenshots/User_end_Application.png)
+
+# User Menu
+![User_end_menu](screenshots/User_end_menu.png)
 
 # Cart & Order Summary
-![Screenshot (487)](https://github.com/user-attachments/assets/68ce65b5-0dc2-46fa-ad0e-85ad1e7c3ebf)
+![cart_order_summary](screenshots/cart_order_summary.png)
 
 # Checkout page
-![Screenshot (488)](https://github.com/user-attachments/assets/806da76e-d997-4abe-9e79-34b01968ff6b)
+![checkout_pg](screenshots/checkout_pg.png)
 
 # Login
-![Screenshot (489)](https://github.com/user-attachments/assets/cfbef047-272a-45ee-b594-3bd9c738d532)
+![login](screenshots/login.png)
 
 
 ## Table of Contents
