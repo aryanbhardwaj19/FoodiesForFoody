@@ -1,0 +1,6 @@
+.card-modern .card,
+.card-modern.card {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}

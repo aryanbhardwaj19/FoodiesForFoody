@@ -1,0 +1,126 @@
+.checkout-page {
+  padding-top: 24px;
+  padding-bottom: 26px;
+}
+
+.checkout-main {
+  background: var(--section-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.checkout-progress {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.checkout-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.checkout-step span {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.checkout-step.is-active {
+  color: var(--heading);
+}
+
+.checkout-step.is-active span {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.checkout-heading h1 {
+  font-size: 2rem;
+  margin-bottom: 0;
+}
+
+.checkout-summary-list,
+.checkout-form-col form {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+}
+
+.checkout-summary-list {
+  overflow: hidden;
+}
+
+.checkout-summary-item {
+  border-color: #F5F5F4 !important;
+}
+
+.checkout-form-col form {
+  padding: 18px;
+}
+
+.checkout-form-col .form-control,
+.checkout-form-col .form-select {
+  border-radius: 10px;
+  border-color: var(--border);
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.checkout-form-col .form-control:focus,
+.checkout-form-col .form-select:focus {
+  border-color: #FDBA74;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+}
+
+.checkout-submit-btn {
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+
+.checkout-submit-btn:hover {
+  background: var(--accent-hover);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .checkout-main {
+    padding: 14px 10px;
+    border-radius: 14px;
+  }
+
+  .checkout-heading h1 {
+    font-size: 1.6rem;
+  }
+
+  .checkout-progress {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 375px) {
+  .checkout-form-col form {
+    padding: 12px;
+  }
+
+  .checkout-step {
+    font-size: 0.82rem;
+  }
+}

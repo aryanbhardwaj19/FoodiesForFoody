@@ -1,0 +1,23 @@
+.app-shell {
+  min-height: 100vh;
+  background: var(--app-bg);
+}
+
+.app-route-shell {
+  padding-top: 12px;
+}
+
+.app-route-shell > * {
+  animation: pageIn 280ms ease;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
